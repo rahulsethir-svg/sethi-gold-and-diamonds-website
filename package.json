@@ -1,0 +1,8 @@
+{
+  "name":"sethi-gold-diamonds-website",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0","functions:deploy":"firebase deploy --only functions"},
+  "dependencies":{"firebase":"^11.0.0","lucide":"^0.468.0","lucide-static":"^0.468.0"},
+  "devDependencies":{"vite":"^6.0.0"}
+}
