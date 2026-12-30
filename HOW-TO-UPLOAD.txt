@@ -1,6 +1,0 @@
-FULL PACKAGE - Sethi Gold and Diamonds (works on GitHub Pages, no build needed)
-1. Unzip. Open your repository on GitHub.
-2. Upload everything from INSIDE this folder (index.html, src, public, functions, .nojekyll ...). Same names replace the old files.
-3. Settings > Pages > Deploy from a branch > main > / (root).
-4. Wait 1-2 minutes, press Ctrl+Shift+R.
-Edit your phone numbers, social links and video link at the top of src/main.js (section EDIT THESE).
