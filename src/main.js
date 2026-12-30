@@ -216,7 +216,7 @@ async function login(){
   const ad=await FB.getDoc(FB.doc(db,'admins',r.user.uid));
   if(!ad.exists()){await FB.signOut(auth);toast('This account is not an admin.');return;}
   adminUser=r.user;openAdmin(false);
- }catch(e){toast('Login failed. Check owner credentials.');}
+ }catch(e){console.warn(e);alert('Login failed: '+(e.code||e.message));}
 }
 function openAdmin(demo){document.querySelector('#adminLogin').classList.add('hidden');document.querySelector('#adminPanel').classList.remove('hidden');adminTab('site',demo);}
 function reopenAdmin(tab){render();show('adminModal');openAdmin(!cloud());adminTab(tab,!cloud());}
