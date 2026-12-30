@@ -1,0 +1,30 @@
+SETHI GOLD & DIAMONDS - ADMIN PANEL + OTP ACCOUNTS (one-time setup, about 20 minutes)
+
+Until you do this, the site works in DEMO mode: no OTP, and admin changes stay only in your own browser.
+Use a NEW Firebase project for this website. Do not reuse Book My Function or Virtual Studio.
+
+1. console.firebase.google.com > Add project > name it  sethi-gold-diamonds
+2. Build > Authentication > Get started > Sign-in method: turn ON  Email/Password  and  Phone.
+   Phone > "Phone numbers for testing": add +91 YOUR NUMBER with code 123456 (free testing).
+   Authentication > Settings > Authorized domains > Add:  rahulsethir-svg.github.io
+   (and your own domain later, e.g. sethigoldanddiamonds.in and www.sethigoldanddiamonds.in)
+   Settings > SMS region policy: allow India.
+3. Build > Firestore Database > Create database > Production mode > asia-south1 (Mumbai).
+   Rules tab > select all > paste the contents of firestore.rules from this package > Publish.
+4. Project settings (gear) > Your apps > </> Web > register  "Sethi website"  (no hosting).
+   Copy the config values and paste them into the file  firebase-config.js  in this package
+   (replace every YOUR_... value). Upload firebase-config.js to GitHub.
+5. Make yourself admin:
+   a) Authentication > Users > Add user: your email + a strong password. Copy its User UID.
+   b) Firestore > Data > Start collection  admins  > Document ID = that User UID
+      > add field  active  (boolean) = true  > Save.
+6. Open your site, scroll to the footer and tap "Admin" (or open  yoursite/#admin ).
+   Log in with that email and password. Tabs: Website, Rates & calculator, Products, Enquiries, Customers.
+
+IMPORTANT
+- OTP SMS: new Firebase projects can send only 10 real SMS a day. For more, add a billing account (Blaze).
+  After that each SMS is charged by Google. Test numbers are always free.
+- Visitors must verify their mobile (OTP) to send an enquiry and to use Virtual Try-On.
+  The consent box wording is stored with each account. Have your Privacy Policy / Terms checked by an Indian lawyer.
+- The Firebase web key in firebase-config.js is meant to be public. The security rules protect your data.
+- Photos you add as products are compressed and stored inside the database (no Storage plan needed).
