@@ -103,7 +103,7 @@ function wireV2(){
  document.querySelector('#navTry').onclick=e=>{e.preventDefault();needOtp(()=>show('studioModal'));document.querySelector('#v2Nav').classList.remove('show');};
  document.querySelectorAll('#v2Nav a').forEach(a=>{if(!a.dataset.cat&&a.id!=='colBtn')a.addEventListener('click',()=>document.querySelector('#v2Nav').classList.remove('show'));});
  const sp=document.querySelector('#studioModal .studio-work>div:first-child');
- if(sp&&!document.querySelector('#portraitCam')){sp.insertAdjacentHTML('afterbegin','<label>Or take a photo now<input id="portraitCam" type="file" accept="image/*" capture="user"/></label>');document.querySelector('#portraitCam').onchange=previewPortrait;}
+ if(sp&&!document.querySelector('#portraitCam')){sp.insertAdjacentHTML('afterbegin','<label>Or take a photo now<input id="portraitCam" type="file" accept="image/*" capture="user"/></label>');document.querySelector('#portraitCam').onchange=e=>document.querySelector('#portrait').onchange(e);}
 }
 function openRates(){
  const r=settings.rates, ok=Number(r['22K'])>0;
