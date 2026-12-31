@@ -1,0 +1,77 @@
+/* Sethi admin workspace */
+body.adm-open{overflow:hidden}
+.adm{position:fixed;inset:0;z-index:90;display:flex;background:#f4efe6;font-family:'DM Sans',sans-serif;color:#2a1d14}
+.adm.hidden{display:none}
+.adm-side{width:250px;background:linear-gradient(180deg,#1b130d,#2a1d14);color:#f3e3c3;display:flex;flex-direction:column;flex-shrink:0;z-index:3}
+.adm-brand{display:flex;align-items:center;gap:12px;padding:20px 18px;border-bottom:1px solid #ffffff1a}
+.adm-brand img{width:44px;height:44px;object-fit:contain;background:#fbf3e6;border-radius:10px;padding:3px}
+.adm-brand b{font:700 24px/1 'Cormorant Garamond',serif;letter-spacing:1.5px;display:block;color:#f3cf86}
+.adm-brand small{font-size:11px;letter-spacing:1px;color:#c9b48e;text-transform:uppercase}
+.adm-side nav{flex:1;overflow:auto;padding:14px 10px;display:flex;flex-direction:column;gap:4px}
+.adm-side nav button{display:flex;align-items:center;gap:12px;background:none;border:0;color:#e8d6b5;font-size:14.5px;padding:12px 14px;border-radius:10px;cursor:pointer;text-align:left}
+.adm-side nav button i{font-style:normal;width:22px;text-align:center;font-size:17px}
+.adm-side nav button:hover{background:#ffffff14}
+.adm-side nav button.on{background:linear-gradient(90deg,#d9a645,#b98429);color:#1f1510;font-weight:600}
+.adm-side-foot{padding:14px 18px;border-top:1px solid #ffffff1a;display:flex;flex-direction:column;gap:10px;font-size:13px}
+.adm-side-foot a{color:#f3cf86;text-decoration:none}
+.adm-side-foot button{background:#ffffff14;color:#f3e3c3;border:0;border-radius:8px;padding:10px;cursor:pointer}
+.adm-main{flex:1;display:flex;flex-direction:column;min-width:0}
+.adm-top{display:flex;align-items:center;gap:14px;padding:14px 26px;background:#fffdf9;border-bottom:1px solid #e8dcc6}
+.adm-top h1{font:600 30px/1 'Cormorant Garamond',serif;margin:0;flex:1}
+.adm-burger{display:none;background:none;border:0;font-size:24px;cursor:pointer}
+.adm-x{background:#f1e8d6;border:0;border-radius:50%;width:34px;height:34px;font-size:20px;cursor:pointer}
+.adm-badge{font-size:12px;padding:6px 12px;border-radius:20px;font-weight:600}
+.adm-badge.live{background:#e1f4e5;color:#1d7a35}.adm-badge.demo{background:#fdecc8;color:#8a5a0a}
+.adm-body{flex:1;overflow:auto;padding:24px 26px 60px;display:flex;flex-direction:column;gap:18px}
+.adm-card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 12px #5a3d1a14;border:1px solid #f0e6d3}
+.adm-card h3{font:600 22px 'Cormorant Garamond',serif;margin:0 0 6px}
+.adm-muted{color:#7a6a58;font-size:13px;line-height:1.5;margin:4px 0 10px}
+.adm-warn{background:#fff3d6;border:1px solid #f0cf86;color:#7a520b;border-radius:12px;padding:12px 16px;font-size:13px}
+.adm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.adm-stat{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 12px #5a3d1a14;border:1px solid #f0e6d3;display:flex;flex-direction:column;gap:4px}
+.adm-stat i{font-style:normal;font-size:24px}.adm-stat b{font:700 32px/1.1 'Cormorant Garamond',serif}.adm-stat span{font-size:13px;color:#7a6a58}
+.adm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.adm-todo{list-style:none;padding:0;margin:8px 0 0}.adm-todo li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #f3ead9}
+.adm-todo li span{width:22px;height:22px;border-radius:50%;border:1.5px solid #d9b873;display:grid;place-items:center;font-size:12px;flex-shrink:0}
+.adm-todo li.done span{background:#2e9b4b;border-color:#2e9b4b;color:#fff}.adm-todo li.done a{color:#9a8c7a;text-decoration:line-through}
+.adm-todo a,.adm-card a{color:#9a6a14;text-decoration:none;font-weight:500}
+.adm-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f3ead9}.adm-row.top{align-items:flex-start;border:0;padding-top:0}
+.adm-row small,.adm-prod small{display:block;color:#8a7a68;font-size:12px;margin-top:2px}.adm-row p{margin:8px 0 0;font-size:14px}
+.adm-pill{font-size:11px;padding:4px 10px;border-radius:20px;background:#eee6d6;color:#6b5a45;font-weight:600}.adm-pill.new{background:#ffe4b5;color:#8a4b00}.adm-pill.ok{background:#e1f4e5;color:#1d7a35}
+.adm-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:10px}
+.adm-f{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#5a4a38;font-weight:500}
+.adm-f input,.adm-f select,.adm-f textarea,.adm-bar input{border:1.5px solid #e4d6bb;border-radius:10px;padding:11px 12px;font:inherit;font-size:14px;background:#fffdf9;width:100%;box-sizing:border-box}
+.adm-f input:focus,.adm-f select:focus,.adm-f textarea:focus{outline:0;border-color:#c28d33;box-shadow:0 0 0 3px #d9a64533}
+.adm-card>.adm-f{margin-top:14px}
+.adm-btn{display:inline-block;border:0;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center;font-family:inherit}
+.adm-btn.gold{background:linear-gradient(#efc772,#d29c3b);color:#2a1d14}.adm-btn.dark{background:#2a1d14;color:#f3cf86}.adm-btn.ghost{background:#f1e8d6;color:#4a3b2a}.adm-btn.danger{background:#fde4e1;color:#b3261e}
+.adm-btn:disabled{opacity:.5}
+.adm-save{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.adm-media{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:12px}
+.adm-tile{border:1px solid #efe3cb;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;background:#fffdf9}
+.adm-tile img{width:100%;height:130px;object-fit:cover;border-radius:10px;background:#eee}
+.adm-tile small{color:#8a7a68;font-size:12px}.adm-tile .st{color:#b3261e}
+.adm-plist{display:flex;flex-direction:column}
+.adm-prod{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #f3ead9;flex-wrap:wrap}
+.adm-prod img{width:58px;height:58px;object-fit:cover;border-radius:10px;background:#eee}.adm-prod>div{flex:1;min-width:150px}
+.adm-photo{display:flex;gap:18px;align-items:flex-start;margin:14px 0;flex-wrap:wrap}.adm-photo img{width:130px;height:130px;object-fit:cover;border-radius:12px;border:1px solid #eadfc9}.adm-photo img[hidden]{display:none}
+.adm-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 16px}
+.adm-steps div{background:#fbf3e6;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.5;display:flex;gap:10px}
+.adm-steps b{background:#2a1d14;color:#f3cf86;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;flex-shrink:0;font-size:12px}
+.adm-frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin:14px 0}
+.adm-frame{position:relative;border-radius:10px;overflow:hidden;border:1px solid #eadfc9;background:#fff}
+.adm-frame img{width:100%;height:84px;object-fit:cover;display:block}.adm-frame>span{position:absolute;top:4px;left:4px;background:#2a1d14;color:#f3cf86;font-size:11px;border-radius:8px;padding:1px 7px}
+.adm-frame div{display:flex}.adm-frame button{flex:1;border:0;background:#f4ecdc;padding:5px 0;cursor:pointer;font-size:11px}
+.adm-spin{max-width:340px;margin:10px 0}.adm-spin img{width:100%;border-radius:12px;max-height:300px;object-fit:contain;background:#faf6ee}.adm-spin input{width:100%}
+.adm-bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.adm-bar input{max-width:260px}
+.adm-seg{display:flex;background:#f1e8d6;border-radius:10px;padding:3px}.adm-seg button{border:0;background:none;padding:8px 14px;border-radius:8px;cursor:pointer;font-size:13px}.adm-seg button.on{background:#2a1d14;color:#f3cf86}
+.adm-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.adm hr{border:0;border-top:1px solid #f0e6d3;margin:18px 0}
+.adm-shade{display:none}
+@media(max-width:900px){
+ .adm-side{position:fixed;left:0;top:0;bottom:0;transform:translateX(-100%);transition:.25s}
+ .adm.side-open .adm-side{transform:none}
+ .adm.side-open .adm-shade{display:block;position:fixed;inset:0;background:#0006;z-index:2}
+ .adm-burger{display:block}.adm-top{padding:12px 14px}.adm-top h1{font-size:24px}.adm-badge{display:none}
+ .adm-body{padding:14px 12px 60px}.adm-stats{grid-template-columns:1fr 1fr}.adm-grid2{grid-template-columns:1fr}
+}
