@@ -1,3 +1,0 @@
-Upload everything from INSIDE this folder to your GitHub repository (same names replace old files).
-Then follow SETUP-ADMIN-AND-OTP.txt to switch on the admin panel and OTP.
-Settings > Pages > Deploy from a branch > main > / (root). Wait 1-2 minutes, press Ctrl+Shift+R.
